@@ -1,3 +1,3 @@
 Welcome to the McsGui wiki!
 
-# Components
+# [Components](https://github.com/mcvanstee/McsGui/wiki/McsGui-Components)
