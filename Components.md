@@ -27,4 +27,68 @@ The following code example creates a Button_s, sets its Bitmap to 'FILE_KEY_ICON
 
 ***
 
+## Rectangle
+### _Description_
+### Examples
+
+***
+
 ## Item
+### _Description_
+### Examples
+
+***
+
+## Label
+### _Description_
+### Examples
+
+***
+
+## TextBlock
+### _Description_
+### Examples
+
+***
+
+## Checkbox
+### _Description_
+### Examples
+
+***
+
+## RadioGroup
+### _Description_
+### Examples
+
+***
+
+## ListView
+### _Description_
+### Examples
+
+***
+
+## ListViewItem
+### _Description_
+### Examples
+
+***
+
+## Row
+### _Description_
+### Examples
+
+***
+
+## Column
+### _Description_
+### Examples
+
+***
+
+## Grid
+### _Description_
+### Examples
+
+***
